@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch
+*.pth
+*.pt
+*.pkl
+
+# MMSegmentation
+work_dirs/
+data/
+results/
+results_vis/
+*.log
+*.json
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Local config
+local_config.py
+
+# Others
+.idea/
+*.egg-info/
+dist/
+build/

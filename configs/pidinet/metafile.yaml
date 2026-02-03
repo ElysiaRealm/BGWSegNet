@@ -1,0 +1,112 @@
+Collections:
+- Name: PiDiNet
+  Metadata:
+    Training Data:
+      - Cityscapes
+      - ADE20K
+      - Pascal VOC 2012 + Aug
+      - PhenoBench
+  Paper:
+    URL: https://arxiv.org/abs/2108.07009
+    Title: 'Pixel Difference Networks for Efficient Edge Detection'
+  README: configs/pidinet/README.md
+  Code:
+    URL: https://github.com/open-mmlab/mmsegmentation/blob/main/mmseg/models/backbones/pidinet.py
+    Version: v1.0.0
+  Converted From:
+    Code: https://github.com/zhuoinoulu/pidinet
+
+Models:
+  - Name: pidinet-s_2xb6-120k_1024x1024-cityscapes
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-S
+      crop size: (1024,1024)
+      lr schd: 120000
+      Training Memory (GB): 7.6
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: Cityscapes
+        Metrics:
+          mIoU: 78.8
+          mIoU(ms+flip): 80.1
+    Config: configs/pidinet/pidinet-s_2xb6-120k_1024x1024-cityscapes.py
+    Weights: https://download.openmmlab.com/mmsegmentation/v0.5/pidinet/pidinet-s_2xb6-120k_1024x1024-cityscapes/pidinet-s_2xb6-120k_1024x1024-cityscapes_20230227_144259-03693588.pth
+
+  - Name: pidinet-l_2xb4-120k_1024x1024-cityscapes
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-L
+      crop size: (1024,1024)
+      lr schd: 120000
+      Training Memory (GB): 12.2
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: Cityscapes
+        Metrics:
+          mIoU: 80.1
+          mIoU(ms+flip): 81.3
+    Config: configs/pidinet/pidinet-l_2xb4-120k_1024x1024-cityscapes.py
+    Weights: https://download.openmmlab.com/mmsegmentation/v0.5/pidinet/pidinet-l_2xb4-120k_1024x1024-cityscapes/pidinet-l_2xb4-120k_1024x1024-cityscapes_20230227_144259-c5fae0eb.pth
+
+  - Name: pidinet-s_2xb4-80k_512x512-voc12aug
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-S
+      crop size: (512,512)
+      lr schd: 80000
+      Training Memory (GB): 3.2
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: Pascal VOC 2012 + Aug
+        Metrics:
+          mIoU: 76.8
+          mIoU(ms+flip): 77.5
+    Config: configs/pidinet/pidinet-s_2xb4-80k_512x512-voc12aug.py
+    Weights: https://download.openmmlab.com/mmsegmentation/v0.5/pidinet/pidinet-s_2xb4-80k_512x512-voc12aug/pidinet-s_2xb4-80k_512x512-voc12aug_20230227_144259-a4e8c4f3.pth
+
+  - Name: pidinet-s_2xb8-160k_512x512-ade20k
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-S
+      crop size: (512,512)
+      lr schd: 160000
+      Training Memory (GB): 8.4
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: ADE20K
+        Metrics:
+          mIoU: 38.2
+          mIoU(ms+flip): 39.0
+    Config: configs/pidinet/pidinet-s_2xb8-160k_512x512-ade20k.py
+    Weights: https://download.openmmlab.com/mmsegmentation/v0.5/pidinet/pidinet-s_2xb8-160k_512x512-ade20k/pidinet-s_2xb8-160k_512x512-ade20k_20230227_144259-b7b61660.pth
+
+  - Name: pidinet-s_2xb8-150e_608x608-phenobench
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-S
+      crop size: (608,608)
+      lr schd: 150 epochs
+      Training Memory (GB): 5.8
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: PhenoBench
+        Metrics:
+          mIoU: 0.0  # 待填充实际训练结果
+    Config: configs/pidinet/pidinet-s_2xb8-150e_608x608-phenobench.py
+    Weights: null  # 待填充实际权重路径
+
+  - Name: pidinet-l_2xb8-150e_608x608-phenobench
+    In Collection: PiDiNet
+    Metadata:
+      backbone: PiDiNet-L
+      crop size: (608,608)
+      lr schd: 150 epochs
+      Training Memory (GB): 9.2
+    Results:
+      - Task: Semantic Segmentation
+        Dataset: PhenoBench
+        Metrics:
+          mIoU: 0.0  # 待填充实际训练结果
+    Config: configs/pidinet/pidinet-l_2xb8-150e_608x608-phenobench.py
+    Weights: null  # 待填充实际权重路径
